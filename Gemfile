@@ -70,3 +70,5 @@ group :test do
 end
 
 gem "tailwindcss-rails", "~> 4.4"
+
+gem "parallel", "~> 2.1"
