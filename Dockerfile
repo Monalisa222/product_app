@@ -79,7 +79,11 @@ FROM ruby:3.3.10
 
 WORKDIR /app
 
-RUN apt-get update -qq && apt-get install -y nodejs postgresql-client
+RUN apt-get update -qq && apt-get install -y \
+  build-essential \
+  libpq-dev \
+  nodejs \
+  postgresql-client
 
 COPY Gemfile* ./
 RUN bundle install
